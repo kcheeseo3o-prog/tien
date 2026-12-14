@@ -1,0 +1,25 @@
+body {
+  font-family: system-ui, sans-serif;
+  color: #3d2b31;
+  max-width: 420px;
+  margin: auto;
+  padding: 20px 14px 40px;
+  background-color: #fff5f7;
+  background-image: radial-gradient(#f9d3df 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+}
+h1 { text-align: center; color: #d6336c; font-size: 28px; margin: 8px 0 18px; }
+.the { background: white; border-radius: 20px; padding: 16px; margin-bottom: 16px; box-shadow: 0 4px 14px rgba(214, 51, 108, 0.12); }
+h2 { margin: 0 0 10px; font-size: 18px; color: #d6336c; }
+h3 { margin: 14px 0 8px; font-size: 15px; color: #b02a5b; }
+input, select, button { width: 100%; box-sizing: border-box; font-size: 16px; padding: 11px 12px; margin: 5px 0; border-radius: 12px; border: 1px solid #f3c4d2; background: #fffafb; font-family: inherit; }
+button { background: #d6336c; color: white; border: none; cursor: pointer; font-weight: 600; }
+button:active { transform: scale(0.98); }
+.phu { background: white; color: #d6336c; border: 1px dashed #e58aa8; }
+.so { text-align: center; font-weight: 700; font-size: 18px; background: #fff0f4; border-radius: 12px; padding: 10px; margin: 10px 0 0; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: #fffafb; border: 1px solid #fbe0e8; padding: 8px 12px; margin: 6px 0; border-radius: 12px; font-size: 15px; }
+li button { width: auto; margin: 0; padding: 5px 10px; font-size: 14px; }
+.ngay { background: white; border-radius: 20px; padding: 14px; margin-bottom: 14px; box-shadow: 0 4px 14px rgba(214, 51, 108, 0.12); }
+.dau-ngay { display: flex; justify-content: space-between; font-weight: 700; color: #d6336c; padding: 0 4px 6px; }
+.dau-ngay span:last-child { color: #3d2b31; }

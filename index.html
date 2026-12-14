@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sổ chi tiêu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🌸 Chi tiêu của t</h1>
+
+  <section class="the">
+    <h2>✏️ Ghi khoản chi</h2>
+    <input id="ngay" type="date">
+    <input id="ten" placeholder="Mua gì? 🧋">
+    <input id="tien" type="number" placeholder="Bao nhiêu? 💸">
+    <select id="muc"></select>
+    <button id="themmuc" class="phu">＋ Thêm mục mới</button>
+    <button id="them">Thêm ✨</button>
+    <p class="so">☀️ Tổng ngày này: <span id="tongngay">0</span> đ</p>
+  </section>
+
+  <section class="the">
+    <h2>📅 Xem theo tháng</h2>
+    <input id="thang" type="month">
+    <p class="so">💰 Tổng tháng: <span id="tong">0</span> đ</p>
+    <h3>🍱 Theo mục</h3>
+    <ul id="theomuc"></ul>
+  </section>
+
+   <h3>📒 Chi tiết</h3>
+  <div id="danhsach"></div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
